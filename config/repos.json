@@ -1,0 +1,11 @@
+{
+  "repos": [
+    {
+      "owner": "shiba4life",
+      "name": "fold_db",
+      "label": "FoldDB"
+    }
+  ],
+  "refreshIntervalMs": 30000,
+  "defaultRepo": "shiba4life/fold_db"
+}
